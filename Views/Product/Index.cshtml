@@ -1,0 +1,20 @@
+﻿@model IEnumerable<product_application.Models.Product>
+
+<h2>Product List</h2>
+
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Price</th>
+    </tr>
+
+    @foreach (var p in Model)
+    {
+        <tr>
+            <td>@p.Id</td>
+            <td>@p.Name</td>
+            <td>Rs @p.Price</td>
+        </tr>
+    }
+</table>
